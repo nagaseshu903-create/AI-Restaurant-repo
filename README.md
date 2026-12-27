@@ -1,2 +1,16 @@
-# AI-Restaurant-repo
-AI-powered restaurant ordering agent on Telegram, built with n8n and Google Gemini. Shares the menu, takes and tracks orders in Google Sheets, calculates bills, and emails customers and the owner.
+{
+  "name": "restaurant-ai-agent",
+  "description": "A Telegram chatbot that takes restaurant orders, calculates bills, saves orders and sends email updates.",
+  "platform": "n8n",
+  "ai_model": "Google Gemini",
+  "integrations": ["Telegram", "Google Sheets", "Gmail"],
+  "features": [
+    "View menu",
+    "Place orders",
+    "Calculate bill",
+    "Find existing orders",
+    "Update menu",
+    "Email the customer and business owner"
+  ],
+  "license": "MIT"
+}
